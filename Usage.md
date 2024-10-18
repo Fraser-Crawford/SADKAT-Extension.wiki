@@ -33,7 +33,7 @@ This dataframe will now contain an extensive list of parameters about the drople
 
 For viscous solutions, high concentrations or fast evaporation rates, modelling internal droplet diffusion is important. Under these conditions, a concentration gradient can form internally, giving an enhanced mass fraction of solute at the surface (slowing evaporation) and thus also lowering the efflorescence time.
 
-These droplets share an interface with uniform droplets so possess near identical usage. Again, use 'RadialDroplet.from_mfs()' now with the optional argument of "layers". 
+These droplets share an interface with uniform droplets so possess near identical usage. Again, use 'RadialDroplet.from_mfs()' now with the optional argument of "layers". Note that the solution in these droplets must be of type `ViscousSolution`.
 
 'droplet = RadialDroplet.from_mfs(viscous_aqueous_NaCl,Atmosphere(293),np.array([0,0,0]),50e-6,0.1,293,layers=10)'
 
