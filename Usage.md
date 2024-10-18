@@ -1,4 +1,4 @@
-# Usage
+# Solutions
 Already defined solutions can be accessed from the "solution_definitions.py" file. These have defined values for:
 
 * Their solvent. For current solutions, they use water, though ethanol, propanol and butanol are currently defined solvents. 
