@@ -10,7 +10,7 @@ Already defined solutions can be accessed from the "solution_definitions.py" fil
 * A fitting function for finding the solution activity from the mass fraction of solute in the solution
 * The real refractive index of the solid solute
 
-These likewise need to be defined to add your own solution. For the fitting functions, its recommended to use a density vs square root of mass fraction of the solute function (polynomial fit coefficients can be entered into "fit.py" `DensityVsMassFractionFit()` function for this).
+These likewise need to be defined to add your own solution. For the fitting functions, its recommended to use a density vs square root of mass fraction of the solute function (polynomial fit coefficients can be entered into "fit.py" `DensityVsMassFractionFit()` function for this). The page on best practise for adding solution definitions provides a method for using E-Aim to retrieve these fits.
 
 # Uniform Droplets (traditional SADKAT)
 
