@@ -16,6 +16,8 @@ Currently defined solutions (LEFT: description, RIGHT: name in code):
 
 `'LiNO3 in water': aqueous_LiNO3,`
 
+`'Ammonium Sulfate in water': aqueous_ammonium_sulfate'`
+
 `'NaNO3 in water': aqueous_NaNO3,`
 
 `'KNO3 in water': aqueous_KNO3,`
