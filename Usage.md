@@ -14,7 +14,7 @@ These likewise need to be defined to add your own solution. For the fitting func
 
 # Suspensions (TBI)
 
-Suspensions represent insoluble particles suspended in a solution. Definitions for these are supplied as functions that need to be given a **particle radius** and a **mass / volume fraction** in solvent. The specific definition is then returned that can be passed into the `SuspensionDroplet` class to make your droplet. 
+Suspensions represent insoluble particles suspended in a solution. Definitions for these are supplied as functions that need to be given a **particle radius**. The specific definition is then returned that can be passed into the `SuspensionDroplet` class to make your droplet. 
 
 Information required for a suspension creating function:
 
