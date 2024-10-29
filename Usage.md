@@ -12,6 +12,17 @@ Already defined solutions can be accessed from the "solution_definitions.py" fil
 
 These likewise need to be defined to add your own solution. For the fitting functions, its recommended to use a density vs square root of mass fraction of the solute function (polynomial fit coefficients can be entered into "fit.py" `DensityVsMassFractionFit()` function for this). The page on best practise for adding solution definitions provides a method for using E-Aim to retrieve these fits.
 
+# Suspensions (TBI)
+
+Suspensions represent insoluble particles suspended in a solution. Definitions for these are supplied as functions that need to be given a **particle radius** and a **mass / volume fraction** in solvent. The specific definition is then returned that can be passed into the `SuspensionDroplet` class to make your droplet. 
+
+Information required for a suspension creating function:
+
+* Solvent definition
+* Specific heat capacity of the particles
+* Critical volume fraction (above which a shell forms), defaults to theoretical minimum of pi/6.
+* Solvent viscosity vs. temperature fit
+
 # Uniform Droplets (traditional SADKAT)
 
 To access old SADKAT functionality, use the `UniformDroplet.from_mfs()` function.
