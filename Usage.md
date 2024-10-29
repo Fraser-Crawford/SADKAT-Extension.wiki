@@ -55,3 +55,8 @@ These droplets are evolved and recorded in the same way:
 `trajectory = droplet.integrate(2)`
 
 `dataframe = droplet.complete_trajectory()`
+
+# Suspension Droplets
+These are similar to `RadialDroplets` but the added material is insoluble. This means that these materials are effectively evaporating as pure water droplets (they have slightly different specific heat capacities so different wet bulb temperature). At a certain size, the insoluble material will be packed to a critical volume fraction (taken as pi/6 for a theoretical minimum) at which point a solid, immovable shell would form at the droplet surface. At this point the simulation quits, similar to the efflorescence termination. 
+
+These droplets are defined using a `Suspension` a solvent with a viscosity fit + some information on the solid component such as density, critical volume fraction, radius and specific heat capacity. 
