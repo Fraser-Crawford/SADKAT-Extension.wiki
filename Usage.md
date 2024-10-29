@@ -19,7 +19,7 @@ Suspensions represent insoluble particles suspended in a solution. Definitions f
 Information required for a suspension creating function:
 
 * Solvent definition
-* Specific heat capacity of the particles
+* Specific heat capacity of the suspension as a function of temperature and mass fraction of particles
 * Critical volume fraction (above which a shell forms), defaults to theoretical minimum of pi/6.
 * Solvent viscosity vs. temperature fit
 
