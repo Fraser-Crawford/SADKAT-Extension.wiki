@@ -37,7 +37,7 @@ These droplets share an interface with uniform droplets so possess near identica
 
 `droplet = RadialDroplet.from_mfs(viscous_aqueous_NaCl,Atmosphere(293),np.array([0,0,0]),50e-6,0.1,293,layers=10)`
 
-I recommend trying different numbers of layers. Too few and the behaviour will act identical to a uniform droplet. Too many and the numerical instability will be too great, causing early termination of the simulation. 
+I recommend trying different numbers of layers. Too few and the behaviour will act identical to a uniform droplet. Too many and the numerical instability will be too great, causing early termination of the simulation (alongside long runtimes). 50 to 100 layers seems to be the sweet spot.
 
 These droplets are evolved and recorded in the same way:
 
